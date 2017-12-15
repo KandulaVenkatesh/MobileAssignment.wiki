@@ -55,11 +55,11 @@ For demo import and app in Android Studio
 
 **Text to speech **
 
-![Alt text](https://github.com/hiteshsahu/Text-to-Speech---Speech-to-Text/blob/master/Art/text_to_speech.png "tts")
+![](https://github.com/KandulaVenkatesh/MobileAssignment/blob/master/part2assignment3/Documentation/TTS.png)
 
 **Speech to Text **
 
-![Alt text](https://github.com/hiteshsahu/Text-to-Speech---Speech-to-Text/blob/master/Art/speech_to_text.png "stt")
+![](https://github.com/KandulaVenkatesh/MobileAssignment/blob/master/part2assignment3/Documentation/STT.png)
 
 **Process converted output eg. Share converted text on social media
 
