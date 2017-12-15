@@ -75,7 +75,7 @@ For demo import and app in Android Studio
 Simply drop translation_engine package in your project and start using one liners.
 
 
-Copyright 2015 Hitesh Kumar Sahu
+
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
